@@ -1,0 +1,6 @@
+[project]
+name = "tx-receipt-parser"
+version = "0.1.0"
+description = "Parse Ethereum-style transaction receipts and summarize gas and logs."
+authors = [{ name = "Thijs Hartmann" }]
+requires-python = ">=3.10"
